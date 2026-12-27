@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Claim Your Document Suit License</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #0b0f17;
+      color: #e5e7eb;
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 24px;
+      text-align: center;
+    }
+    .card {
+      max-width: 440px;
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 14px;
+      padding: 28px 24px;
+    }
+    h1 { font-size: 1.25rem; margin: 0 0 10px; }
+    p { color: #9ca3af; font-size: 0.95rem; line-height: 1.5; margin: 0 0 20px; }
+    a.btn {
+      display: inline-block;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 18px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 id="title">Opening Your License Page…</h1>
+    <p id="msg">Your payment is complete. Redirecting you to claim your Document Suit Universal License key.</p>
+    <a id="claim-link" class="btn" href="https://document-suit.onrender.com/v1/license/claim?provider=dodo">Open License Page</a>
+  </div>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (!params.get("provider")) {
+        params.set("provider", "dodo");
+      }
+      var status = (params.get("status") || "").toLowerCase();
+      var target = "https://document-suit.onrender.com/v1/license/claim?" + params.toString();
+      var link = document.getElementById("claim-link");
+      link.href = target;
+
+      if (status === "failed" || status === "cancelled" || status === "canceled") {
+        document.getElementById("title").textContent = "Payment Not Completed";
+        document.getElementById("msg").textContent =
+          "Your checkout was not completed. If you were charged, email zenvort@outlook.com with your payment receipt.";
+        link.textContent = "Return to Document Suit";
+        link.href = "https://document-suit.github.io/";
+        return;
+      }
+
+      window.location.replace(target);
+    })();
+  </script>
+</body>
+</html>
