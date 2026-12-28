@@ -1,77 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://document-suit.github.io/</loc>
+    <loc>https://document-suite.github.io/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/about.html</loc>
+    <loc>https://document-suite.github.io/about.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/contact.html</loc>
+    <loc>https://document-suite.github.io/contact.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/offline-pdf-privacy.html</loc>
+    <loc>https://document-suite.github.io/offline-pdf-privacy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/compress-pdf-under-100kb-200kb-offline.html</loc>
+    <loc>https://document-suite.github.io/compress-pdf-under-100kb-200kb-offline.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/stitch-id-card-front-back-pdf-offline.html</loc>
+    <loc>https://document-suite.github.io/stitch-id-card-front-back-pdf-offline.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/verify-pdf-signature-offline.html</loc>
+    <loc>https://document-suite.github.io/verify-pdf-signature-offline.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/bulk-qr-from-excel-offline.html</loc>
+    <loc>https://document-suite.github.io/bulk-qr-from-excel-offline.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/offline-batch-image-converter.html</loc>
+    <loc>https://document-suite.github.io/offline-batch-image-converter.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/privacy.html</loc>
+    <loc>https://document-suite.github.io/privacy.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/terms.html</loc>
+    <loc>https://document-suite.github.io/terms.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/refund.html</loc>
+    <loc>https://document-suite.github.io/refund.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/cancellation.html</loc>
+    <loc>https://document-suite.github.io/cancellation.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/delivery.html</loc>
+    <loc>https://document-suite.github.io/delivery.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/license.html</loc>
+    <loc>https://document-suite.github.io/license.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
